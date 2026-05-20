@@ -1,0 +1,92 @@
+.todo{
+    width: 100%;
+    background-color: grey;
+    font-family: Roboto;
+}
+#portada{
+    background-image: url("https://media.timeout.com/images/105969935/750/422/image.jpg")  ;
+    background-size: cover;
+    width: 100%;
+    color: white;
+    object-fit: cover;
+ font-size:20px;} 
+ #de-madrid{
+    color: red;
+ 
+ }
+ #portada h1,h5{
+    text-align: left;
+    margin-left: 20px; 
+ } 
+#historia{
+    color: white;
+    font-size: 20px;
+    margin: 0px auto;
+    width: 70%;
+    h2{
+        color: red;
+    }
+}
+header{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    height: 60px;
+    nav{
+        display: flex;
+        gap: 20px;
+        a{
+            color: white;
+            text-decoration: none;
+            font-size: 10px;
+        }
+}
+}
+#palmares{
+    color: white;
+    font-size: 20px;
+    margin: 0px auto;
+    width: 70%;
+    }
+#actualidad{
+    color: white; 
+    font-size: 20px;
+    margin: 0px auto;
+    width: 70%;
+     
+    h2{
+        color: red;
+    }
+}
+#jugadores{ 
+    color: white; 
+    font-size: 20px;
+    margin: 0px auto;
+    width: 70%;
+     
+    h2{
+        color: red;
+    }
+}   
+#aupa{
+    background-image: url("https://images.adsttc.com/media/images/5cb4/fd1e/284d/d1c7/2f00/005f/newsletter/Estadio-futbol-Wanda-Metropolitano-Madrid-Espan%CC%83a-Europa_Disen%CC%83o-interior-graderio_Cruz-y-Ortiz_PPE_51.jpg?1555365141");
+    object-fit: cover;
+    background-width: 100%;
+    color: white;
+    font-size: 20px;
+    margin: 0px auto;
+    width: 100%;
+    h1{
+        color: red;
+        justify-content: center;
+        display: flex; 
+        align-content: center;
+     
+    }
+    p{
+        justify-content: center;
+        display: flex;  
+    }   
+}
